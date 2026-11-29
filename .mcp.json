@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "vajb-sign": { "type": "http", "url": "https://vajbsign.com/mcp" }
+  }
+}
