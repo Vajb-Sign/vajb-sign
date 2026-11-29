@@ -1,9 +1,23 @@
 {
   "name": "vajb-sign",
   "displayName": "Vajb Sign",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "license": "Apache-2.0",
   "description": "Send finished PDFs for e-signature, follow up signers and keep watch dates on signed agreements through the Vajb Sign connector. Includes a Swedish company register check. Does not draft or review contract content.",
-  "author": { "name": "Vibe Studios AB", "url": "https://vajbsign.com" },
-  "privacyPolicyUrl": "https://vajbsign.com/en/privacy"
+  "author": {
+    "name": "Vibe Studios AB",
+    "url": "https://vajbsign.com"
+  },
+  "privacyPolicyUrl": "https://vajbsign.com/en/privacy",
+  "homepage": "https://vajbsign.com",
+  "repository": "https://github.com/Vajb-Sign/vajb-sign",
+  "documentationUrl": "https://vajbsign.com/en/examples",
+  "supportUrl": "mailto:contact@vajbsign.com",
+  "keywords": [
+    "e-signature",
+    "contracts",
+    "signing",
+    "pdf",
+    "sweden"
+  ]
 }
